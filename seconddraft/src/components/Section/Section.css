@@ -1,0 +1,25 @@
+.section {
+  padding: 6rem 1.5rem;
+  background-color: #0f0f0f;
+  color: #f5f5f5;
+}
+
+.section-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.02em;
+}
+
+.section-description {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #cfcfcf;
+  margin-bottom: 1rem;
+}

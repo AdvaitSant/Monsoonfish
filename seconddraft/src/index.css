@@ -1,0 +1,30 @@
+/* CSS Reset */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+    padding-top: var(--navbar-height);
+
+  padding: 0;
+  background: #0e0e0e;
+  color: #f2f2f2;
+  font-family: "Inter", sans-serif;
+}
+
+/* Remove default input styles where needed */
+input,
+textarea,
+select,
+button {
+  font-family: "Inter", serif;
+;
+}
+
+/* Improve text rendering */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

@@ -1,0 +1,13 @@
+@import "../../styles/variables.css";
+
+.site-footer {
+  padding: 4rem 1.5rem 2.5rem;
+  text-align: center;
+  border-top: 1px solid var(--border);
+}
+
+.site-footer p {
+  font-size: 0.7rem;
+  color: var(--muted);
+  letter-spacing: 0.12em;
+}

@@ -1,0 +1,9 @@
+:root {
+  --fg: #f2f2f2;
+  --muted: #9a9a9a;
+  --accent: #c9b37e;
+  --border: rgba(255, 255, 255, 0.1);
+
+  /* Layout */
+  --navbar-height: 72px;
+}

@@ -1,0 +1,448 @@
+/* ---------- ROOT ---------- */
+
+.admin-container {
+  padding: 2rem 3rem;
+  color: var(--fg);
+  font-family: "Inter", sans-serif;
+}
+
+.admin-nav {
+  font-family: "Playfair Display", serif;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.75rem;
+}
+
+/* ---------- FILTER BAR ---------- */
+
+.admin-filters {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.admin-filters select,
+.admin-filters input {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--fg);
+  padding: 0.4rem 0.6rem;
+  font-size: 0.75rem;
+}
+
+/* ---------- MAIN TABLE ---------- */
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+.admin-table th,
+.admin-table td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.6rem 0.4rem;
+  font-size: 0.75rem;
+  text-align: left;
+}
+
+.admin-table th {
+  color: var(--muted);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.clickable-row {
+  cursor: pointer;
+}
+
+.clickable-row:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+/* ---------- ADD BUTTON IN DASHBOARD ---------- */
+
+.add-btn {
+  margin-left: 0.5rem;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--fg);
+  font-size: 0.8rem;
+  padding: 0 0.4rem;
+  cursor: pointer;
+}
+
+.add-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* ---------- START GROUPING BUTTON ---------- */
+
+.grouping-trigger {
+  background: none;
+  border: 1px solid var(--border);
+  padding: 0.5rem 1.2rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  color: var(--fg);
+  cursor: pointer;
+  margin-bottom: 2rem;
+}
+
+.grouping-trigger:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ---------- GROUPING PANEL ---------- */
+
+.grouping-panel {
+  border-top: 1px solid var(--border);
+  padding-top: 2rem;
+  margin-top: 2rem;
+}
+
+.grouping-panel h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.1rem;
+  margin-bottom: 0.6rem;
+}
+
+/* ---------- GROUPING TABLES ---------- */
+
+.grouping-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+.grouping-table td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.5rem 0.4rem;
+  font-size: 0.75rem;
+}
+
+.grouping-table.suggestion tr {
+  transition: opacity 0.2s ease;
+}
+
+/* ---------- GROUPING BUTTONS ---------- */
+
+.grouping-panel button {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--fg);
+  padding: 0.4rem 0.9rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  margin-bottom: 1.2rem;
+}
+
+.grouping-panel button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.grouping-panel button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* ---------- FINALIZE ---------- */
+
+.finalize-btn {
+  margin-top: 1rem;
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ---------- REMOVE BUTTON ---------- */
+
+.grouping-table button {
+  font-size: 0.9rem;
+  padding: 0 0.4rem;
+}
+
+/* ---------- ROOT ---------- */
+
+.admin-container {
+  padding: 2rem 3rem;
+  color: var(--fg);
+  font-family: "Inter", sans-serif;
+}
+
+.admin-nav {
+  font-family: "Playfair Display", serif;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.75rem;
+}
+
+/* ---------- FILTER BAR ---------- */
+
+.admin-filters {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.admin-filters select,
+.admin-filters input {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--fg);
+  padding: 0.4rem 0.6rem;
+  font-size: 0.75rem;
+}
+
+/* ---------- MAIN TABLE ---------- */
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+.admin-table th,
+.admin-table td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.6rem 0.4rem;
+  font-size: 0.75rem;
+  text-align: left;
+}
+
+.admin-table th {
+  color: var(--muted);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.clickable-row {
+  cursor: pointer;
+}
+
+.clickable-row:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+/* ---------- ADD BUTTON IN DASHBOARD ---------- */
+
+.add-btn {
+  margin-left: 0.5rem;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--fg);
+  font-size: 0.8rem;
+  padding: 0 0.4rem;
+  cursor: pointer;
+}
+
+.add-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* ---------- START GROUPING BUTTON ---------- */
+
+.grouping-trigger {
+  background: none;
+  border: 1px solid var(--border);
+  padding: 0.5rem 1.2rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  color: var(--fg);
+  cursor: pointer;
+  margin-bottom: 2rem;
+}
+
+.grouping-trigger:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ---------- GROUPING PANEL ---------- */
+
+.grouping-panel {
+  border-top: 1px solid var(--border);
+  padding-top: 2rem;
+  margin-top: 2rem;
+}
+
+.grouping-panel h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.1rem;
+  margin-bottom: 0.6rem;
+}
+
+/* ---------- GROUPING TABLES ---------- */
+
+.grouping-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+.grouping-table td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.5rem 0.4rem;
+  font-size: 0.75rem;
+}
+
+.grouping-table.suggestion tr {
+  transition: opacity 0.2s ease;
+}
+
+/* ---------- GROUPING BUTTONS ---------- */
+
+.grouping-panel button {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--fg);
+  padding: 0.4rem 0.9rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  margin-bottom: 1.2rem;
+}
+
+.grouping-panel button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.grouping-panel button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* ---------- FINALIZE ---------- */
+
+.finalize-btn {
+  margin-top: 1rem;
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ---------- REMOVE BUTTON ---------- */
+
+.grouping-table button {
+  font-size: 0.9rem;
+  padding: 0 0.4rem;
+}
+/* ===============================
+   APPLICANT DETAIL CARD
+   =============================== */
+
+.detail-panel {
+  position: fixed;
+  top: 50%;
+  right: 3rem;
+  transform: translateY(-50%);
+
+  width: 420px;
+  max-height: 85vh;
+  overflow-y: auto;
+
+  background: rgba(15, 15, 15, 0.96);
+  border: 1px solid var(--border);
+  padding: 2rem;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  z-index: 200;
+}
+
+/* Header */
+.detail-panel h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+  margin-bottom: 1.2rem;
+}
+
+/* Sections */
+.detail-panel section {
+  margin-bottom: 1.6rem;
+}
+
+.detail-panel h4 {
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.4rem;
+}
+
+/* Text */
+.detail-panel p {
+  font-size: 0.78rem;
+  line-height: 1.6;
+  margin-bottom: 0.4rem;
+  color: var(--fg);
+}
+
+/* Long responses */
+.detail-panel section p + p {
+  margin-top: 0.6rem;
+}
+
+/* AI evaluation emphasis */
+.detail-panel section strong {
+  font-weight: 500;
+  color: var(--accent);
+}
+
+/* Override controls */
+.detail-panel select,
+.detail-panel textarea {
+  width: 100%;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--fg);
+  padding: 0.5rem;
+  font-size: 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.detail-panel textarea {
+  min-height: 70px;
+  resize: none;
+}
+
+/* Buttons */
+.detail-panel button {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--fg);
+  padding: 0.5rem 1.1rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  cursor: pointer;
+  margin-right: 0.6rem;
+}
+
+.detail-panel button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Close button spacing */
+.detail-panel > button:last-child {
+  margin-top: 1rem;
+}
+
+/* ===============================
+   MOBILE FALLBACK
+   =============================== */
+
+@media (max-width: 900px) {
+  .detail-panel {
+    right: 50%;
+    transform: translate(50%, -50%);
+    width: 90%;
+  }
+}

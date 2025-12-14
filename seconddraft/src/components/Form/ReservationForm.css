@@ -1,0 +1,76 @@
+@import "../../styles/variables.css";
+
+.form-step {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-step h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+}
+
+.form-step p {
+  color: var(--muted);
+}
+
+input,
+textarea {
+  background: none;
+  border: 1px solid var(--border);
+  padding: 0.9rem 1rem;
+  color: var(--fg);
+  font-family: "Inter", sans-serif;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(255,255,255,0.4);
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+textarea {
+  min-height: 140px;
+  resize: none;
+}
+
+.form-step button {
+  margin-top: 1.5rem;
+  align-self: flex-start;
+  background: none;
+  border: none;
+  color: var(--fg);
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  cursor: pointer;
+  border-bottom: 1px solid var(--border);
+}
+
+.form-step button:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+select {
+  background: none;
+  border: 1px solid var(--border);
+  padding: 0.9rem 1rem;
+  color: var(--fg);
+  font-family: "Inter", sans-serif;
+}
+
+select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+option {
+  background: #0b0b0b;
+}
+
