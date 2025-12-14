@@ -1,0 +1,444 @@
+[
+  {
+    "id": 1765717683434,
+    "submittedAt": "2025-12-14T13:08:03.434Z",
+    "applicant": {
+      "name": "Advait",
+      "age": 23,
+      "relationship": "single",
+      "cities": [
+        "Pune",
+        "Bangalore"
+      ],
+      "bucketPlace": "Tokyo",
+      "flavorPrompt": "Cumin. Not because it’s comforting on its own, but because it quietly anchors so many dishes I’ve grown up with. It’s rarely the star, yet when it’s missing, something feels incomplete. That subtle presence is what makes it familiar—it doesn’t demand attention, it reassures through repetition.",
+      "ordinaryPrompt": "Leftovers. They’re usually treated as an afterthought, but they’re often more considered than the original meal—adjusted, recombined, and eaten with more awareness. I’ve come to see them less as repetition and more as a second interpretation.",
+      "dietaryPreference": "non_vegetarian",
+      "allergies": "",
+      "email": "Advait_sant@gmail.com",
+      "phone": "9022445801"
+    },
+    "system_evaluation": {
+      "type": "evaluation",
+      "system_status": "REJECT_AI",
+      "threshold": 65,
+      "compatibility_score": 50,
+      "signals": {
+        "abstraction_ability": "medium",
+        "reinterpretation_openness": "medium",
+        "reasoning_strength": "medium",
+        "emotional_temperature": "neutral",
+        "comfort_attachment": "medium"
+      },
+      "flags": {
+        "expects_unchanged_comfort": false,
+        "requires_gentle_framing": true
+      },
+      "model_observations": {
+        "notable_strength": "Responses suggest reflective intent, though evaluation could not be fully resolved.",
+        "notable_tension": "Model output could not be reliably parsed into structured evaluation."
+      }
+    },
+    "admin_override": null
+  },
+
+  {
+    "id": 1765717001001,
+    "submittedAt": "2025-12-14T10:15:00.000Z",
+    "applicant": {
+      "name": "Rhea",
+      "age": 24,
+      "relationship": "single",
+      "cities": ["Mumbai"],
+      "bucketPlace": "Lisbon",
+      "flavorPrompt": "Toasted peanuts. They show up everywhere quietly, and their warmth feels familiar because it never tries to dominate the dish.",
+      "ordinaryPrompt": "Waiting. It used to feel like wasted time, but now I see it as a space where decisions actually form.",
+      "dietaryPreference": "vegetarian",
+      "allergies": "",
+      "email": "rhea@example.com",
+      "phone": "9000000001"
+    },
+    "system_evaluation": {
+      "type": "evaluation",
+      "system_status": "ACCEPT",
+      "threshold": 65,
+      "compatibility_score": 78,
+      "signals": {
+        "abstraction_ability": "high",
+        "reinterpretation_openness": "high",
+        "reasoning_strength": "medium",
+        "emotional_temperature": "neutral",
+        "comfort_attachment": "low"
+      },
+      "flags": {
+        "expects_unchanged_comfort": false,
+        "requires_gentle_framing": false
+      },
+      "model_observations": {
+        "notable_strength": "Strong abstraction rooted in everyday experience.",
+        "notable_tension": "Reasoning could be more explicitly articulated."
+      }
+    },
+    "admin_override": null
+  },
+
+  {
+    "id": 1765717001002,
+    "submittedAt": "2025-12-14T10:18:00.000Z",
+    "applicant": {
+      "name": "Kabir",
+      "age": 27,
+      "relationship": "single",
+      "cities": ["Delhi"],
+      "bucketPlace": "Istanbul",
+      "flavorPrompt": "Ghee. It signals familiarity because it carries memory more than taste.",
+      "ordinaryPrompt": "Repetition. Doing the same thing twice rarely produces the same result.",
+      "dietaryPreference": "non_vegetarian",
+      "allergies": "",
+      "email": "kabir@example.com",
+      "phone": "9000000002"
+    },
+    "system_evaluation": {
+      "type": "evaluation",
+      "system_status": "ACCEPT",
+      "threshold": 65,
+      "compatibility_score": 82,
+      "signals": {
+        "abstraction_ability": "high",
+        "reinterpretation_openness": "high",
+        "reasoning_strength": "high",
+        "emotional_temperature": "neutral",
+        "comfort_attachment": "low"
+      },
+      "flags": {
+        "expects_unchanged_comfort": false,
+        "requires_gentle_framing": false
+      },
+      "model_observations": {
+        "notable_strength": "Clear conceptual framing with strong reasoning.",
+        "notable_tension": "Minimal emotional texture."
+      }
+    },
+    "admin_override": null
+  },
+
+  {
+    "id": 1765717001003,
+    "submittedAt": "2025-12-14T10:22:00.000Z",
+    "applicant": {
+      "name": "Ananya",
+      "age": 22,
+      "relationship": "single",
+      "cities": ["Bangalore"],
+      "bucketPlace": "Kyoto",
+      "flavorPrompt": "Black pepper. It’s familiar because it adjusts itself depending on context.",
+      "ordinaryPrompt": "Silence. It’s not absence, it’s structure.",
+      "dietaryPreference": "eggetarian",
+      "allergies": "",
+      "email": "ananya@example.com",
+      "phone": "9000000003"
+    },
+    "system_evaluation": {
+      "type": "evaluation",
+      "system_status": "ACCEPT",
+      "threshold": 65,
+      "compatibility_score": 74,
+      "signals": {
+        "abstraction_ability": "high",
+        "reinterpretation_openness": "medium",
+        "reasoning_strength": "medium",
+        "emotional_temperature": "neutral",
+        "comfort_attachment": "medium"
+      },
+      "flags": {
+        "expects_unchanged_comfort": false,
+        "requires_gentle_framing": false
+      },
+      "model_observations": {
+        "notable_strength": "Conceptual sensitivity to context.",
+        "notable_tension": "Reinterpretation remains slightly cautious."
+      }
+    },
+    "admin_override": null
+  },
+
+  {
+    "id": 1765717001004,
+    "submittedAt": "2025-12-14T10:30:00.000Z",
+    "applicant": {
+      "name": "Samar",
+      "age": 26,
+      "relationship": "single",
+      "cities": ["Pune"],
+      "bucketPlace": "Berlin",
+      "flavorPrompt": "Salt. It’s invisible until it’s missing.",
+      "ordinaryPrompt": "Mistakes. They’re drafts, not failures.",
+      "dietaryPreference": "non_vegetarian",
+      "allergies": "",
+      "email": "samar@example.com",
+      "phone": "9000000004"
+    },
+    "system_evaluation": {
+      "type": "evaluation",
+      "system_status": "ACCEPT",
+      "threshold": 65,
+      "compatibility_score": 80,
+      "signals": {
+        "abstraction_ability": "high",
+        "reinterpretation_openness": "high",
+        "reasoning_strength": "medium",
+        "emotional_temperature": "neutral",
+        "comfort_attachment": "low"
+      },
+      "flags": {
+        "expects_unchanged_comfort": false,
+        "requires_gentle_framing": false
+      },
+      "model_observations": {
+        "notable_strength": "Strong metaphor alignment with concept.",
+        "notable_tension": "Reasoning slightly compressed."
+      }
+    },
+    "admin_override": null
+  },
+
+  {
+    "id": 1765717001005,
+    "submittedAt": "2025-12-14T10:35:00.000Z",
+    "applicant": {
+      "name": "Ishaan",
+      "age": 29,
+      "relationship": "single",
+      "cities": ["Ahmedabad"],
+      "bucketPlace": "Rome",
+      "flavorPrompt": "Tomato. It feels familiar because it adapts without losing identity.",
+      "ordinaryPrompt": "Routine. It’s a framework, not a trap.",
+      "dietaryPreference": "vegetarian",
+      "allergies": "",
+      "email": "ishaan@example.com",
+      "phone": "9000000005"
+    },
+    "system_evaluation": {
+      "type": "evaluation",
+      "system_status": "ACCEPT",
+      "threshold": 65,
+      "compatibility_score": 71,
+      "signals": {
+        "abstraction_ability": "medium",
+        "reinterpretation_openness": "medium",
+        "reasoning_strength": "medium",
+        "emotional_temperature": "neutral",
+        "comfort_attachment": "medium"
+      },
+      "flags": {
+        "expects_unchanged_comfort": false,
+        "requires_gentle_framing": true
+      },
+      "model_observations": {
+        "notable_strength": "Balanced reasoning and openness.",
+        "notable_tension": "Leans toward stability."
+      }
+    },
+    "admin_override": null
+  },
+
+  {
+    "id": 1765717001006,
+    "submittedAt": "2025-12-14T10:40:00.000Z",
+    "applicant": {
+      "name": "Neel",
+      "age": 25,
+      "relationship": "single",
+      "cities": ["Chennai"],
+      "bucketPlace": "Seoul",
+      "flavorPrompt": "Coconut. It holds memory differently depending on form.",
+      "ordinaryPrompt": "Maps. They guide but never replace experience.",
+      "dietaryPreference": "vegan",
+      "allergies": "",
+      "email": "neel@example.com",
+      "phone": "9000000006"
+    },
+    "system_evaluation": {
+      "type": "evaluation",
+      "system_status": "ACCEPT",
+      "threshold": 65,
+      "compatibility_score": 76,
+      "signals": {
+        "abstraction_ability": "high",
+        "reinterpretation_openness": "medium",
+        "reasoning_strength": "medium",
+        "emotional_temperature": "neutral",
+        "comfort_attachment": "low"
+      },
+      "flags": {
+        "expects_unchanged_comfort": false,
+        "requires_gentle_framing": false
+      },
+      "model_observations": {
+        "notable_strength": "Flexible conceptual framing.",
+        "notable_tension": "Could push reinterpretation further."
+      }
+    },
+    "admin_override": null
+  },
+
+  {
+    "id": 1765717001007,
+    "submittedAt": "2025-12-14T10:45:00.000Z",
+    "applicant": {
+      "name": "Mehul",
+      "age": 28,
+      "relationship": "single",
+      "cities": ["Surat"],
+      "bucketPlace": "New York",
+      "flavorPrompt": "Butter. It’s familiar because it softens without erasing edges.",
+      "ordinaryPrompt": "Comfort zones. They expand when questioned gently.",
+      "dietaryPreference": "eggetarian",
+      "allergies": "",
+      "email": "mehul@example.com",
+      "phone": "9000000007"
+    },
+    "system_evaluation": {
+      "type": "evaluation",
+      "system_status": "ACCEPT",
+      "threshold": 65,
+      "compatibility_score": 69,
+      "signals": {
+        "abstraction_ability": "medium",
+        "reinterpretation_openness": "medium",
+        "reasoning_strength": "medium",
+        "emotional_temperature": "warm",
+        "comfort_attachment": "medium"
+      },
+      "flags": {
+        "expects_unchanged_comfort": false,
+        "requires_gentle_framing": true
+      },
+      "model_observations": {
+        "notable_strength": "Emotionally attuned reasoning.",
+        "notable_tension": "Moderate risk tolerance."
+      }
+    },
+    "admin_override": null
+  },
+
+  {
+    "id": 1765717001008,
+    "submittedAt": "2025-12-14T10:50:00.000Z",
+    "applicant": {
+      "name": "Aarav",
+      "age": 24,
+      "relationship": "single",
+      "cities": ["Jaipur"],
+      "bucketPlace": "Dubai",
+      "flavorPrompt": "Sugar. It’s familiar because it’s immediate.",
+      "ordinaryPrompt": "Traffic. It’s just delay.",
+      "dietaryPreference": "non_vegetarian",
+      "allergies": "",
+      "email": "aarav@example.com",
+      "phone": "9000000008"
+    },
+    "system_evaluation": {
+      "type": "evaluation",
+      "system_status": "REJECT_AI",
+      "threshold": 65,
+      "compatibility_score": 48,
+      "signals": {
+        "abstraction_ability": "low",
+        "reinterpretation_openness": "low",
+        "reasoning_strength": "low",
+        "emotional_temperature": "neutral",
+        "comfort_attachment": "high"
+      },
+      "flags": {
+        "expects_unchanged_comfort": true,
+        "requires_gentle_framing": true
+      },
+      "model_observations": {
+        "notable_strength": "Directness.",
+        "notable_tension": "Limited abstraction."
+      }
+    },
+    "admin_override": null
+  },
+
+  {
+    "id": 1765717001009,
+    "submittedAt": "2025-12-14T10:55:00.000Z",
+    "applicant": {
+      "name": "Kunal",
+      "age": 27,
+      "relationship": "single",
+      "cities": ["Indore"],
+      "bucketPlace": "Bangkok",
+      "flavorPrompt": "Cheese. It’s comforting because it’s rich.",
+      "ordinaryPrompt": "Habits. They exist to make life easier.",
+      "dietaryPreference": "vegetarian",
+      "allergies": "",
+      "email": "kunal@example.com",
+      "phone": "9000000009"
+    },
+    "system_evaluation": {
+      "type": "evaluation",
+      "system_status": "REJECT_AI",
+      "threshold": 65,
+      "compatibility_score": 52,
+      "signals": {
+        "abstraction_ability": "low",
+        "reinterpretation_openness": "low",
+        "reasoning_strength": "medium",
+        "emotional_temperature": "warm",
+        "comfort_attachment": "high"
+      },
+      "flags": {
+        "expects_unchanged_comfort": true,
+        "requires_gentle_framing": true
+      },
+      "model_observations": {
+        "notable_strength": "Clarity.",
+        "notable_tension": "Prefers familiarity over reinterpretation."
+      }
+    },
+    "admin_override": null
+  },
+
+  {
+    "id": 1765717001010,
+    "submittedAt": "2025-12-14T11:00:00.000Z",
+    "applicant": {
+      "name": "Rohit",
+      "age": 23,
+      "relationship": "single",
+      "cities": ["Nagpur"],
+      "bucketPlace": "Goa",
+      "flavorPrompt": "Milk. It reminds me of mornings.",
+      "ordinaryPrompt": "Schedules. They keep things predictable.",
+      "dietaryPreference": "vegetarian",
+      "allergies": "",
+      "email": "rohit@example.com",
+      "phone": "9000000010"
+    },
+    "system_evaluation": {
+      "type": "evaluation",
+      "system_status": "REJECT_AI",
+      "threshold": 65,
+      "compatibility_score": 45,
+      "signals": {
+        "abstraction_ability": "low",
+        "reinterpretation_openness": "low",
+        "reasoning_strength": "low",
+        "emotional_temperature": "neutral",
+        "comfort_attachment": "high"
+      },
+      "flags": {
+        "expects_unchanged_comfort": true,
+        "requires_gentle_framing": true
+      },
+      "model_observations": {
+        "notable_strength": "Honesty.",
+        "notable_tension": "Minimal engagement with reinterpretation."
+      }
+    },
+    "admin_override": null
+  }
+]
